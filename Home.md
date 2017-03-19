@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 This package is a core library of APIs:
 
@@ -11,6 +11,6 @@ Among others, this API forms the foundation of several bioinformatics tools:
 * [BioDocumentViewer](https://github.com/pgdurand/BioDocumentViewer)
 * [BlastViewer](https://github.com/pgdurand/BlastViewer)
 
-##Documentation
+## Documentation
 
 Javadoc is [here](https://pgdurand.github.io/Bioinformatics-Core-API/api/).
