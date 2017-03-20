@@ -10,7 +10,12 @@ Among others, this API forms the foundation of several bioinformatics tools:
 * [BLAST Filter](https://github.com/pgdurand/BLAST-Filter-Tool)
 * [BioDocumentViewer](https://github.com/pgdurand/BioDocumentViewer)
 * [BlastViewer](https://github.com/pgdurand/BlastViewer)
+* [BeeDeeM](https://github.com/pgdurand/BeeDeeM)
 
 ## Documentation
 
 Javadoc is [here](https://pgdurand.github.io/Bioinformatics-Core-API/api/).
+
+## Use cases
+
+[Read this article](https://github.com/pgdurand/BeeDeeM/wiki/Explore-annotated-BLAST-results) to review how you can write very easily your own Java software to analyse an annotated BLAST results.
